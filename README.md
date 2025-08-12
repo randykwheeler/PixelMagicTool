@@ -3,6 +3,21 @@
 # Pixel Magic Tool
 It is a tool that converts any image into code in JSON WLED format, currently being tested on a 2D Matrix panel, soon I will post news for the serpentine version.
 
+### Running Locally
+To run this tool on your local machine, you need to use a simple web server. This is because modern web browsers have security restrictions (CORS) that prevent the web page from making necessary API calls when opened directly from the file system (`file://`).
+
+A simple web server is included in this repository (`serve.py`). To use it, follow these steps:
+
+1.  Make sure you have Python installed on your system.
+2.  Open a terminal or command prompt in the project directory.
+3.  Run the following command:
+    ```bash
+    python serve.py
+    ```
+4.  Open your web browser and navigate to `http://localhost:8000`.
+
+The Pixel Magic Tool interface should now be running correctly.
+
 ### Features
 - Converts any type of image
 - Option on tape address format
